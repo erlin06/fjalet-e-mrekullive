@@ -1,0 +1,11 @@
+{
+  "name": "Fjalët e Mrekullive — Lojë me Fjalë Shqip",
+  "short_name": "Fjalët Shqip",
+  "description": "Lojë me fjalë si Words of Wonders në gjuhën shqipe, pa coins dhe me kthim mbrapsht plotësisht falas.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2d1a12",
+  "theme_color": "#2d1a12",
+  "lang": "sq"
+}
